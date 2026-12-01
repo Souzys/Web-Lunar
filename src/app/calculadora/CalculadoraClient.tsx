@@ -2,6 +2,7 @@
 
 import React, { useState, useMemo } from 'react';
 import Link from 'next/link';
+import { trackWhatsAppClick } from '@/lib/analytics';
 import {
   Calculator,
   Zap,
@@ -216,6 +217,8 @@ export default function CalculadoraClient() {
     ]
       .filter(Boolean)
       .join('\n');
+
+    trackWhatsAppClick('calculadora_cta', '/calculadora');
 
     window.open(
       `https://wa.me/5561982630397?text=${encodeURIComponent(text)}`,

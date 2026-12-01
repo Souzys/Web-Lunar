@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { usePathname } from 'next/navigation';
+import { trackWhatsAppClick } from '@/lib/analytics';
 
 export default function WhatsAppFloat() {
   const pathname = usePathname();
@@ -89,6 +90,7 @@ export default function WhatsAppFloat() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() => trackWhatsAppClick('whatsapp_float_label', pathname || '/')}
         className="hidden md:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide border border-emerald-500/30 bg-[#0a0f1d]/90 text-white backdrop-blur-md hover:bg-neutral-900 transition-all shadow-[0_4px_16px_rgba(0,0,0,0.4)] group"
       >
         <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse shrink-0" />
@@ -99,6 +101,7 @@ export default function WhatsAppFloat() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() => trackWhatsAppClick('whatsapp_float_icon', pathname || '/')}
         className="relative flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white shadow-[0_4px_20px_rgba(37,211,102,0.45)] hover:shadow-[0_4px_30px_rgba(37,211,102,0.7)] transition-all duration-300 hover:scale-105 active:scale-95 group"
         aria-label="Fale Conosco pelo WhatsApp"
       >
