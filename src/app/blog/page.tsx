@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { BlogClient } from './BlogClient';
 
 export const metadata: Metadata = {
-  title: "Blog & Insights | Tecnologia, Next.js, SEO e Conversão",
+  title: "Blog & Insights: Next.js, SEO e Conversão",
   description: "Artigos, tutoriais e análises sobre desenvolvimento web moderno, Next.js, otimização de conversão, UX/UI e arquitetura de software de alta performance.",
   alternates: {
     canonical: "https://weblunar.com.br/blog",

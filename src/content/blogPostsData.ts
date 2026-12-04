@@ -36,6 +36,76 @@ export interface BlogPostDetail {
 
 export const BLOG_POSTS_I18N: Record<Language, Record<string, BlogPostDetail>> = {
   pt: {
+    'site-institucional-o-que-e-como-criar-2026': {
+      slug: 'site-institucional-o-que-e-como-criar-2026',
+      title: 'Site Institucional em 2026: O Que É, Estrutura Ideal e Quanto Custa',
+      seoTitle: 'Site Institucional: O Que É e Como Criar (2026)',
+      date: '04 de Dezembro, 2026',
+      readTime: '6 min de leitura',
+      category: 'Site Institucional',
+      excerpt: 'Entenda o que é um site institucional, quais páginas ele precisa ter para gerar autoridade no Google e como criar um site institucional profissional que atrai clientes todos os dias.',
+      image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80',
+      author: {
+        name: 'Lucas Souza',
+        role: 'Design & Estratégia de Conversão',
+      },
+      sections: [
+        {
+          heading: 'O que é um site institucional e por que ele ainda é essencial?',
+          paragraphs: [
+            'Um site institucional é a sede digital oficial da sua empresa na internet. Diferente de uma landing page (focada em uma única oferta ou campanha de anúncios), o site institucional apresenta sua marca, serviços, portfólio, diferenciais e formas de contato em um ambiente organizado e preparado para ranquear no Google.',
+            'Em 2026, quando um cliente pesquisa o nome da sua empresa ou busca pelo seu serviço no Google, ele espera encontrar um site institucional rápido, seguro e profissional. Sem isso, a confiança cai e o orçamento vai para o concorrente.',
+          ],
+          callout: 'Regra prática: redes sociais alugam audiência; o site institucional constrói um ativo próprio que gera buscas orgânicas no Google mês após mês.',
+        },
+        {
+          heading: 'Estrutura ideal de um site institucional profissional',
+          paragraphs: [
+            'Para transmitir credibilidade imediata e converter visitantes em pedidos de orçamento, um bom site institucional deve contar com páginas claras e navegação simples:',
+          ],
+          list: [
+            'Página Inicial (Home): proposta de valor clara nos primeiros 5 segundos, prova social e chamada para ação (WhatsApp ou formulário).',
+            'Sobre a Empresa: história, autoridade, equipe e por que o cliente pode confiar no seu trabalho.',
+            'Serviços ou Soluções: páginas dedicadas para cada serviço principal, facilitando o ranqueamento no Google.',
+            'Portfólio ou Cases: exemplos reais de projetos entregues e resultados alcançados.',
+            'Blog / Conteúdo: artigos que respondem dúvidas dos clientes e atraem tráfego orgânico qualificado.',
+            'Contato: formulário rápido, WhatsApp visível e localização (especialmente para negócios locais).',
+          ],
+        },
+        {
+          heading: 'Site institucional vs. Landing Page: qual escolher?',
+          paragraphs: [
+            'A escolha depende do momento da sua empresa e do canal de aquisição principal:',
+          ],
+          table: {
+            headers: ['Critério', 'Site Institucional', 'Landing Page'],
+            rows: [
+              ['Objetivo principal', 'Autoridade, SEO e múltiplos serviços', 'Conversão rápida de uma oferta específica'],
+              ['Tráfego ideal', 'Google Orgânico (SEO) + Marca', 'Google Ads e Meta Ads (Tráfego Pago)'],
+              ['Quantidade de páginas', '5 a 15+ páginas estruturadas', '1 página focada'],
+              ['Prazo médio', '10 a 25 dias úteis', '3 a 7 dias úteis'],
+            ],
+          },
+        },
+        {
+          heading: 'O que define um site institucional que ranqueia no Google',
+          paragraphs: [
+            'Não basta colocar páginas no ar. Para que o seu site institucional apareça nas primeiras posições, ele precisa de arquitetura técnica limpa: carregamento abaixo de 2 segundos no celular (Core Web Vitals), títulos (<title>) objetivos com até 60 caracteres, URLs amigáveis e conteúdo original voltado às dúvidas reais do cliente.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          question: 'Quanto custa criar um site institucional profissional?',
+          answer: 'O investimento varia conforme o nível de personalização, quantidade de páginas e integrações (como blog, área administrativa ou cálculo de orçamento), mas projetos profissionais sob medida costumam partir de R$ 2.500 a R$ 6.000+.',
+        },
+        {
+          question: 'Quanto tempo leva para um site institucional aparecer no Google?',
+          answer: 'A indexação inicial acontece em poucos dias após o envio do sitemap no Google Search Console. Já o ranqueamento consistente para palavras-chave competitivas costuma evoluir entre 60 e 180 dias com bom SEO técnico e conteúdo.',
+        },
+      ],
+      conclusion: 'Investir em um site institucional bem estruturado é o passo mais sólido para deixar de depender apenas de indicações ou anúncios pagos. Com páginas bem definidas, velocidade no celular e SEO técnico em dia, sua empresa passa a ser encontrada por quem já está pronto para contratar.',
+    },
     'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo': {
       slug: 'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo',
       title: 'SEO para IA e GEO em 2026: Como Aparecer no ChatGPT, Perplexity e Google AI Overviews',
@@ -313,6 +383,7 @@ export const BLOG_POSTS_I18N: Record<Language, Record<string, BlogPostDetail>> =
     'como-planejar-primeiro-site-profissional': {
       slug: 'como-planejar-primeiro-site-profissional',
       title: 'Como Planejar um Site Profissional em 2026: Guia Passo a Passo (+ Checklist)',
+      seoTitle: 'Como Planejar um Site Profissional em 2026',
       date: '15 de Outubro, 2026',
       readTime: '5 min de leitura',
       category: 'Planejamento de Site',

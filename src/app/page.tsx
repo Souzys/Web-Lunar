@@ -3,7 +3,9 @@ import { HomeClient } from "./HomeClient";
 import { translations } from "@/content/translations";
 
 export const metadata: Metadata = {
-  title: "Web Lunar | Criação de Sites, Landing Pages e Sistemas",
+  title: {
+    absolute: "Web Lunar | Criação de Sites, Landing Pages e Sistemas",
+  },
   description: "Criamos produtos digitais premium, sistemas web de alta performance, landing pages persuasivas e plataformas e-commerce de alto impacto visual.",
   alternates: {
     canonical: "https://weblunar.com.br",
