@@ -360,8 +360,14 @@ export function ArtigoClient({ post: initialPost }: { post: BlogPostDetail | nul
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
-                href="/contato"
+                href="/calculadora"
                 className="w-full sm:w-auto px-8 py-4 rounded-full bg-primary hover:bg-blue-600 text-white font-semibold text-xs uppercase tracking-widest transition-all shadow-[0_0_20px_rgba(29,77,255,0.3)] hover:scale-105"
+              >
+                Simular Escopo e Prazo
+              </Link>
+              <Link
+                href="/contato"
+                className="w-full sm:w-auto px-8 py-4 rounded-full border border-primary/30 bg-white hover:bg-blue-50 text-primary font-semibold text-xs uppercase tracking-widest transition-all hover:scale-105"
               >
                 {labels.ctaBtn}
               </Link>

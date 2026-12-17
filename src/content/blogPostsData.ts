@@ -824,6 +824,59 @@ export const BLOG_POSTS_I18N: Record<Language, Record<string, BlogPostDetail>> =
       ],
       conclusion: 'Não permita que a lentidão do seu site continue sabotando seus investimentos em marketing e vendas. Converse com a Web Lunar e construa uma presença digital de altíssima performance para a sua empresa.',
     },
+    'site-lento-encarece-google-ads': {
+      slug: 'site-lento-encarece-google-ads',
+      title: 'Site Lento Encarece o Google Ads: Como a Velocidade Reduz o Custo por Clique',
+      seoTitle: 'Site Lento Encarece o Google Ads? Como Reduzir o CPC (2026)',
+      date: '17 de Dezembro, 2026',
+      readTime: '5 min de leitura',
+      category: 'Tráfego & Conversão',
+      excerpt: 'Entenda por que páginas demoradas derrubam o Índice de Qualidade no Google Ads, aumentam o custo por clique e desperdiçam verba de campanha no celular.',
+      image: '/printvolk.webp',
+      author: {
+        name: 'Lucas Souza',
+        role: 'Fundador da Web Lunar',
+      },
+      sections: [
+        {
+          heading: 'O imposto invisível da lentidão nas campanhas pagas',
+          paragraphs: [
+            'Muitas empresas aumentam o orçamento de tráfego pago esperando mais orçamentos, mas ignoram o que acontece nos primeiros 3 segundos após o clique. Quando uma página demora para abrir no celular, grande parte dos visitantes fecha a aba antes mesmo de ler a oferta.',
+            'No Google Ads, esse abandono não gera apenas perda de leads: ele sinaliza baixa experiência da página de destino, reduz o Índice de Qualidade e faz você pagar mais caro pelo mesmo clique que um concorrente com site rápido.',
+          ],
+          callout: 'Você paga pelo clique no momento em que o usuário toca no anúncio — se a página não abre rápido, a verba já foi gasta sem chance de conversão.',
+        },
+        {
+          heading: 'Como a velocidade afeta o Índice de Qualidade e o CPC',
+          paragraphs: [
+            'O leilão do Google Ads considera três pilares principais: relevância do anúncio, taxa de cliques esperada e experiência na página de destino. Páginas pesadas, cheias de scripts e imagens sem otimização derrubam essa nota.',
+          ],
+          list: [
+            'Índice de Qualidade menor exige lances mais altos para manter a mesma posição nos resultados.',
+            'Taxa de rejeição alta no 4G/5G reduz drasticamente o retorno sobre o investimento (ROAS).',
+            'Formulários e botões de WhatsApp que demoram para responder travam o fechamento no momento de maior intenção.',
+          ],
+        },
+        {
+          heading: 'O que fazer para transformar cliques em orçamentos',
+          paragraphs: [
+            'Em vez de mandar tráfego pago para uma página genérica e pesada, direcione as campanhas para uma Landing Page focada em conversão, com carregamento abaixo de 1 segundo e mensagem alinhada ao anúncio.',
+            'Quer saber qual estrutura faz mais sentido para o seu momento? Use nossa calculadora gratuita para simular escopo e prazo em 30 segundos.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          question: 'Site rápido realmente reduz o custo por clique no Google Ads?',
+          answer: 'Sim. Melhorar a experiência da página de destino ajuda a elevar o Índice de Qualidade, o que reduz o valor necessário para competir pelas primeiras posições.',
+        },
+        {
+          question: 'Qual é o tempo ideal de carregamento para campanhas?',
+          answer: 'O ideal é que o conteúdo principal apareça em menos de 1,5 segundo no celular, evitando que o visitante abandone a página antes de ver a proposta.',
+        },
+      ],
+      conclusion: 'Antes de colocar mais verba em anúncios, garanta que a página de destino esteja preparada para converter rápido no celular. Simule seu projeto na calculadora da Web Lunar ou fale com nossa equipe.',
+    },
   },
   en: {
     'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo': {
