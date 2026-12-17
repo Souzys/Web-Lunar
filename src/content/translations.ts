@@ -615,6 +615,14 @@ export const translations: Record<Language, TranslationDictionary> = {
       noResults: 'Nenhum artigo encontrado para a sua busca.',
       posts: [
         {
+          slug: 'site-lento-encarece-google-ads',
+          date: '17 de Dezembro, 2026',
+          category: 'Tráfego & Conversão',
+          title: 'Site Lento Encarece o Google Ads: Como a Velocidade Reduz o Custo por Clique',
+          excerpt: 'Entenda por que páginas demoradas derrubam o Índice de Qualidade no Google Ads, aumentam o custo por clique e desperdiçam verba de campanha no celular.',
+          image: '/printvolk.webp',
+        },
+        {
           slug: 'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo',
           date: '21 de Novembro, 2026',
           category: 'GEO & IA Search',
@@ -1184,6 +1192,14 @@ export const translations: Record<Language, TranslationDictionary> = {
       noResults: 'No articles found matching your query.',
       posts: [
         {
+          slug: 'site-lento-encarece-google-ads',
+          date: '17 de Dezembro, 2026',
+          category: 'Tráfego & Conversão',
+          title: 'Site Lento Encarece o Google Ads: Como a Velocidade Reduz o Custo por Clique',
+          excerpt: 'Entenda por que páginas demoradas derrubam o Índice de Qualidade no Google Ads, aumentam o custo por clique e desperdiçam verba de campanha no celular.',
+          image: '/printvolk.webp',
+        },
+        {
           slug: 'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo',
           date: 'November 21, 2026',
           category: 'GEO & AI Search',
@@ -1752,6 +1768,14 @@ export const translations: Record<Language, TranslationDictionary> = {
       searchPlaceholder: 'Buscar artículos...',
       noResults: 'No se encontraron artículos para tu búsqueda.',
       posts: [
+        {
+          slug: 'site-lento-encarece-google-ads',
+          date: '17 de Dezembro, 2026',
+          category: 'Tráfego & Conversão',
+          title: 'Site Lento Encarece o Google Ads: Como a Velocidade Reduz o Custo por Clique',
+          excerpt: 'Entenda por que páginas demoradas derrubam o Índice de Qualidade no Google Ads, aumentam o custo por clique e desperdiçam verba de campanha no celular.',
+          image: '/printvolk.webp',
+        },
         {
           slug: 'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo',
           date: '21 de Noviembre, 2026',
