@@ -832,7 +832,7 @@ export const BLOG_POSTS_I18N: Record<Language, Record<string, BlogPostDetail>> =
       readTime: '5 min de leitura',
       category: 'Tráfego & Conversão',
       excerpt: 'Entenda por que páginas demoradas derrubam o Índice de Qualidade no Google Ads, aumentam o custo por clique e desperdiçam verba de campanha no celular.',
-      image: '/printvolk.webp',
+      image: '/blog-google-ads-speed.jpg',
       author: {
         name: 'Lucas Souza',
         role: 'Fundador da Web Lunar',
@@ -887,7 +887,7 @@ export const BLOG_POSTS_I18N: Record<Language, Record<string, BlogPostDetail>> =
       readTime: '5 min read',
       category: 'Traffic & Conversion',
       excerpt: 'Learn why slow-loading pages hurt your Google Ads Quality Score, raise your cost-per-click, and waste mobile ad spend.',
-      image: '/printvolk.webp',
+      image: '/blog-google-ads-speed.jpg',
       author: {
         name: 'Lucas Souza',
         role: 'Founder at Web Lunar',
@@ -1615,7 +1615,7 @@ export const BLOG_POSTS_I18N: Record<Language, Record<string, BlogPostDetail>> =
       readTime: '5 min de lectura',
       category: 'Tráfico y Conversión',
       excerpt: 'Descubre por qué las páginas lentas bajan el Nivel de Calidad en Google Ads, suben el costo por clic y desperdician presupuesto móvil.',
-      image: '/printvolk.webp',
+      image: '/blog-google-ads-speed.jpg',
       author: {
         name: 'Lucas Souza',
         role: 'Fundador de Web Lunar',
