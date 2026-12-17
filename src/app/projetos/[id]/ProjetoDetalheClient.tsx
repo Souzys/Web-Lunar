@@ -249,7 +249,7 @@ export function ProjetoDetalheClient({ caseStudy: initialCaseStudy }: { caseStud
             <div className="p-3 border-r border-white/5 last:border-none">
               <p className="text-xl font-bold font-mono text-blue-400">Design System</p>
               <p className="text-[10px] font-mono text-neutral-400 uppercase tracking-wider">
-                {activeCaseStudy.stack?.[0]?.toLowerCase().includes('wordpress') ? 'WordPress & Elementor' : 'React Modular'}
+                {activeCaseStudy.stack?.[0]?.toLowerCase().includes('wordpress') ? 'Gestão Simplificada' : 'Arquitetura Sob Medida'}
               </p>
             </div>
             <div className="p-3 col-span-2 sm:col-span-1 border-r border-white/5 last:border-none">

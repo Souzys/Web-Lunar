@@ -541,7 +541,7 @@ export default function CalculadoraClient() {
                   WordPress vs Next.js: Qual escolher em 2026?
                 </h3>
                 <p className="text-xs text-slate-500">
-                  A visão de quem criou o portal Sinapro/SC (WordPress) e a plataforma SNEWS (Next.js).
+                  Como escolher entre autonomia de edição no dia a dia ou velocidade máxima sob medida.
                 </p>
               </Link>
 

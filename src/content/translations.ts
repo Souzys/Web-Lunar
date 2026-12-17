@@ -425,7 +425,7 @@ export const translations: Record<Language, TranslationDictionary> = {
       ],
     },
     techStack: {
-      title: 'TECNOLOGIAS QUE DOMINAMOS',
+      title: 'INFRAESTRUTURA & PADRÃO DE ENGENHARIA',
     },
     impact: {
       tag: 'AQUI VOCÊ ENCONTRA',
@@ -596,8 +596,8 @@ export const translations: Record<Language, TranslationDictionary> = {
           a: 'Depende do escopo: landing pages ficam prontas em 7 a 14 dias úteis, sites institucionais completos em 15 a 25 dias úteis (3 a 5 semanas), e e-commerces ou sistemas web em 20 a 40 dias úteis (4 a 8 semanas). O prazo exato é definido no briefing inicial.',
         },
         {
-          q: 'Vocês usam WordPress ou tecnologias mais modernas?',
-          a: 'Ambos. Usamos WordPress para projetos que precisam de CMS simples e gestão de conteúdo fácil. Para projetos que exigem performance máxima, escalabilidade e animações ricas, desenvolvemos com React, Next.js e Node.js.',
+          q: 'Meu site será fácil de atualizar ou feito sob medida?',
+          a: 'Entregamos exatamente o que o seu negócio precisa: se a sua equipe precisa publicar textos e páginas com autonomia no dia a dia, estruturamos um painel administrativo simples e intuitivo. Se o foco é velocidade máxima, exclusividade visual e escala, construímos uma arquitetura sob medida.',
         },
         {
           q: 'Como funciona o processo depois que fecho o projeto?',

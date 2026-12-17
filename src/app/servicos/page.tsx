@@ -3,13 +3,13 @@ import { ServicosClient } from './ServicosClient';
 
 export const metadata: Metadata = {
   title: "Criação de Sites, Landing Pages e Sistemas Web",
-  description: "Landing Pages de alta conversão, Sites Institucionais em Next.js, E-commerces escaláveis, Sistemas de Agendamento e Otimização de Performance.",
+  description: "Landing Pages de alta conversão, Sites Institucionais de alta autoridade, E-commerces escaláveis, Sistemas de Agendamento e Otimização de Performance.",
   alternates: {
     canonical: "https://weblunar.com.br/servicos",
   },
   openGraph: {
     title: "Serviços de Desenvolvimento Web & Sistemas Digitais | Web Lunar",
-    description: "Landing Pages de alta conversão, Sites Institucionais em Next.js, E-commerces escaláveis, Sistemas de Agendamento e Otimização de Performance.",
+    description: "Landing Pages de alta conversão, Sites Institucionais de alta autoridade, E-commerces escaláveis, Sistemas de Agendamento e Otimização de Performance.",
     url: "https://weblunar.com.br/servicos",
     siteName: "Web Lunar",
     locale: "pt_BR",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Serviços de Desenvolvimento Web & Sistemas Digitais | Web Lunar",
-    description: "Landing Pages de alta conversão, Sites Institucionais em Next.js, E-commerces escaláveis, Sistemas de Agendamento e Otimização de Performance.",
+    description: "Landing Pages de alta conversão, Sites Institucionais de alta autoridade, E-commerces escaláveis, Sistemas de Agendamento e Otimização de Performance.",
     images: ["/printvolk.webp"],
   },
 };
@@ -78,7 +78,7 @@ const serviceSchema = {
             "itemOffered": {
               "@type": "Service",
               "name": "Sites Institucionais & Apps",
-              "description": "Sites e aplicações completas em React e Next.js com design system personalizado."
+              "description": "Sites e aplicações completas com design exclusivo, alta velocidade e foco em conversão."
             }
           },
           {
@@ -110,7 +110,7 @@ const serviceSchema = {
             "itemOffered": {
               "@type": "Service",
               "name": "SEO & Performance Técnica",
-              "description": "Auditoria de Core Web Vitals, velocidade sub-segundo e posicionamento no Google."
+              "description": "Auditoria de velocidade sub-segundo, SEO técnico e posicionamento no Google."
             }
           }
         ]
