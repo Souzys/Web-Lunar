@@ -1,5 +1,6 @@
 import fs from 'fs';
 import crypto from 'crypto';
+import { GOLDEN_CITY_SLUGS } from '../src/content/programmaticSeoData.ts';
 
 const INDEXNOW_KEY = 'a4f9d8e2c7b14a6095e3d2c1b8f0a7e4';
 const HOST = 'weblunar.com.br';
@@ -57,16 +58,7 @@ async function runIndexNow() {
     'https://weblunar.com.br/solucoes/elementor-vs-codigo-sob-medida-performance',
     'https://weblunar.com.br/solucoes/anuncio-direto-whatsapp-vs-landing-page',
     'https://weblunar.com.br/solucoes/seo-tradicional-vs-seo-programatico-ia',
-    'https://weblunar.com.br/solucoes/criacao-de-sites-em-florianopolis',
-    'https://weblunar.com.br/solucoes/agencia-de-seo-em-florianopolis',
-    'https://weblunar.com.br/solucoes/criacao-de-sites-em-joinville',
-    'https://weblunar.com.br/solucoes/criacao-de-sites-em-blumenau',
-    'https://weblunar.com.br/solucoes/criacao-de-sites-em-balneario-camboriu',
-    'https://weblunar.com.br/solucoes/criacao-de-sites-em-brasilia',
-    'https://weblunar.com.br/solucoes/criacao-de-sites-em-sao-paulo',
-    'https://weblunar.com.br/solucoes/criacao-de-sites-em-sorocaba',
-    'https://weblunar.com.br/solucoes/criacao-de-sites-em-porto-alegre',
-    'https://weblunar.com.br/solucoes/agencia-de-seo-em-maringa',
+    ...Array.from(GOLDEN_CITY_SLUGS).map((slug) => `https://weblunar.com.br/solucoes/${slug}`),
     'https://weblunar.com.br/llms.txt',
     'https://weblunar.com.br/llms-full.txt',
   ];
@@ -88,7 +80,7 @@ async function runIndexNow() {
 
   const token = await getGscToken();
   if (token) {
-    const sitemapUrl = 'https://www.weblunar.com.br/sitemap.xml';
+    const sitemapUrl = 'https://weblunar.com.br/sitemap.xml';
     const gscRes = await fetch(
       `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(GSC_SITE_URL)}/sitemaps/${encodeURIComponent(sitemapUrl)}`,
       {

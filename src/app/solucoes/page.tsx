@@ -172,14 +172,14 @@ export default function SolucoesHubPage() {
             </div>
           </section>
 
-          {/* Block 2: 6 High-Demand Regional Hubs */}
+          {/* Block 2: High-Demand Regional Hubs validated by Search Console */}
           <section className="mb-10">
             <div className="border-b border-slate-200 pb-4 mb-8">
               <span className="text-xs uppercase tracking-widest text-primary font-bold block mb-1">
                 ATENDIMENTO REGIONAL ESTRATÉGICO
               </span>
               <h2 className="font-display text-2xl sm:text-3xl font-bold text-slate-900">
-                Principais Polos de Criação de Sites
+                Polos Regionais de Alta Demanda (Sites, SEO, E-commerce e Sistemas)
               </h2>
             </div>
 

@@ -56,8 +56,8 @@ export default async function SolucaoPage({ params }: PageProps) {
     notFound();
   }
 
-  // Permanently redirect legacy city-swapped doorway URLs to canonical niche or /servicos
-  if (page.type === 'niche-city') {
+  // Permanently redirect non-curated city-swapped doorway URLs to canonical niche or /servicos
+  if (page.type === 'niche-city' && !GOLDEN_CITY_SLUGS.has(page.slug)) {
     const baseNicheSlug = page.slug.split('-em-')[0];
     if (PROGRAMMATIC_SEO_PAGES[baseNicheSlug]) {
       permanentRedirect(`/solucoes/${baseNicheSlug}`);

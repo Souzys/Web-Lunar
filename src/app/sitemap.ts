@@ -6,10 +6,10 @@ import { INDEXABLE_PROGRAMMATIC_SEO_LIST } from '@/content/programmaticSeoData';
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://weblunar.com.br';
 
-  const coreLastMod = new Date('2026-11-26T00:00:00.000Z');
+  const coreLastMod = new Date('2026-12-17T00:00:00.000Z');
   const projectLastMod = new Date('2026-10-15T00:00:00.000Z');
-  const blogLastMod = new Date('2026-11-26T00:00:00.000Z');
-  const solucoesLastMod = new Date('2026-11-26T00:00:00.000Z');
+  const blogLastMod = new Date('2026-12-04T00:00:00.000Z');
+  const solucoesLastMod = new Date('2026-12-17T00:00:00.000Z');
 
   // Core routes
   const routes: MetadataRoute.Sitemap = [
@@ -38,7 +38,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     lastModified: blogLastMod,
   }));
 
-  // Indexable Solutions (45 base niches + 6 high-intent comparisons; city doorway pages excluded)
+  // Indexable Solutions (45 base niches + 6 comparisons + 51 GSC-proven regional pages)
   const solutionRoutes: MetadataRoute.Sitemap = INDEXABLE_PROGRAMMATIC_SEO_LIST.map((item) => ({
     url: `${baseUrl}/solucoes/${item.slug}`,
     lastModified: solucoesLastMod,

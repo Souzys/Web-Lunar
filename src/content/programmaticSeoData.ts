@@ -1443,6 +1443,14 @@ function buildAllProgrammaticPages(): Record<string, ProgrammaticPageData> {
       const nextCity = topCities[(cIdx + 1) % topCities.length];
       const nextNiche = topNiches[(nIdx + 1) % topNiches.length];
 
+      const fullNicheCityMeta = `Site para ${niche.singular} em ${city.name}`;
+      const compactNicheCityMeta =
+        `${fullNicheCityMeta} (${city.state})`.length <= 48
+          ? `${fullNicheCityMeta} (${city.state})`
+          : fullNicheCityMeta.length <= 48
+            ? fullNicheCityMeta
+            : `Site: ${niche.singular} (${city.state})`.slice(0, 48);
+
       pages[slug] = {
         slug,
         type: 'niche-city',
@@ -1451,7 +1459,7 @@ function buildAllProgrammaticPages(): Record<string, ProgrammaticPageData> {
         nicheName: niche.name,
         serviceName: `Site e Landing Page para ${niche.singular} em ${city.name}`,
         title: `Site para ${niche.singular} em ${city.name} (${city.state})`,
-        metaTitle: `Site para ${niche.singular} em ${city.name} (${city.state}) | Orçamento no WhatsApp`,
+        metaTitle: compactNicheCityMeta,
         metaDescription: `Site profissional e landing page para ${niche.singular.toLowerCase()} em ${city.name} (${city.state}). Posicione sua empresa no Google e receba contatos qualificados no WhatsApp.`,
         badge: `${niche.singular.toUpperCase()} · ${city.name.toUpperCase()} (${city.state})`,
         heroTitle: `Sites e Landing Pages para ${niche.singular} em`,
@@ -1905,17 +1913,75 @@ export const PROGRAMMATIC_SEO_PAGES: Record<string, ProgrammaticPageData> = buil
 
 export const PROGRAMMATIC_SEO_LIST: ProgrammaticPageData[] = Object.values(PROGRAMMATIC_SEO_PAGES);
 
+// Surgical set of 51 regional & local-niche winners validated by Google Search Console
+// (100% of historical regional clicks + top impressions + 1st/2nd/3rd-page fast rankers).
 export const GOLDEN_CITY_SLUGS = new Set([
-  'criacao-de-sites-em-brasilia',
+  // Pages with proven organic clicks in GSC
+  'site-para-psicologos-e-terapeutas-em-brasilia',
+  'criacao-de-loja-virtual-em-joinville',
+  'criacao-de-loja-virtual-em-santos',
+
+  // Core Criação de Sites regional hubs
   'criacao-de-sites-em-curitiba',
-  'criacao-de-sites-em-goiania',
-  'criacao-de-sites-em-sorocaba',
-  'criacao-de-sites-em-niteroi',
+  'criacao-de-sites-em-brasilia',
+  'criacao-de-sites-em-maceio',
   'criacao-de-sites-em-sao-paulo',
+  'criacao-de-sites-em-blumenau',
+  'criacao-de-sites-em-sorocaba',
+  'criacao-de-sites-em-maringa',
+  'criacao-de-sites-em-londrina',
+  'criacao-de-sites-em-salvador',
+  'criacao-de-sites-em-campinas',
+  'criacao-de-sites-em-florianopolis',
+  'criacao-de-sites-em-porto-alegre',
+  'criacao-de-sites-em-goiania',
+  'criacao-de-sites-em-jundiai',
+  'criacao-de-sites-em-fortaleza',
+  'criacao-de-sites-em-sao-jose-dos-campos',
+  'criacao-de-sites-em-niteroi',
+
+  // High-traction Agência de SEO regional pages
+  'agencia-de-seo-em-piracicaba',
+  'agencia-de-seo-em-sorocaba',
+  'agencia-de-seo-em-maringa',
+  'agencia-de-seo-em-belem',
+  'agencia-de-seo-em-blumenau',
+  'agencia-de-seo-em-joao-pessoa',
+  'agencia-de-seo-em-rio-de-janeiro',
+  'agencia-de-seo-em-florianopolis',
+  'agencia-de-seo-em-curitiba',
+  'agencia-de-seo-em-belo-horizonte',
+  'agencia-de-seo-em-balneario-camboriu',
+
+  // High-intent Loja Virtual / E-commerce regional pages
+  'criacao-de-loja-virtual-em-blumenau',
+  'criacao-de-loja-virtual-em-brasilia',
+  'criacao-de-loja-virtual-em-sao-jose-dos-campos',
+  'criacao-de-loja-virtual-em-fortaleza',
+  'criacao-de-loja-virtual-em-ribeirao-preto',
+  'criacao-de-loja-virtual-em-londrina',
+  'criacao-de-loja-virtual-em-bauru',
+  'criacao-de-loja-virtual-em-curitiba',
+  'criacao-de-loja-virtual-em-balneario-camboriu',
+  'criacao-de-loja-virtual-em-goiania',
+
+  // Fast-ranking Landing Page & Sistemas Web regional pages
+  'criacao-de-landing-page-em-blumenau',
+  'desenvolvimento-de-sistemas-web-em-cuiaba',
+  'desenvolvimento-de-sistemas-web-em-londrina',
+  'desenvolvimento-de-sistemas-web-em-belo-horizonte',
+  'desenvolvimento-de-sistemas-web-em-maceio',
+  'desenvolvimento-de-sistemas-web-em-anapolis',
+
+  // High-traction local Niche × City pages
+  'site-para-consultoria-empresarial-em-brasilia',
+  'site-para-consultoria-empresarial-em-porto-alegre',
+  'site-para-dentistas-em-brasilia',
+  'site-para-imobiliaria-e-corretores-em-brasilia',
 ]);
 
-// High-value unique pages (45 base niches + 6 comparisons + 6 high-demand regional hubs) are indexed.
-// Remaining city-swapped doorway pages permanently redirect.
+// High-value unique pages (45 base niches + 6 comparisons + 51 GSC-proven regional winners) are indexed.
+// Remaining ~319 low-traction city-swapped doorway permutations permanently redirect.
 export const INDEXABLE_PROGRAMMATIC_SEO_LIST: ProgrammaticPageData[] = PROGRAMMATIC_SEO_LIST.filter(
   (page) => page.type === 'niche' || page.type === 'versus' || GOLDEN_CITY_SLUGS.has(page.slug)
 );
