@@ -1193,10 +1193,10 @@ export const translations: Record<Language, TranslationDictionary> = {
       posts: [
         {
           slug: 'site-lento-encarece-google-ads',
-          date: '17 de Dezembro, 2026',
-          category: 'Tráfego & Conversão',
-          title: 'Site Lento Encarece o Google Ads: Como a Velocidade Reduz o Custo por Clique',
-          excerpt: 'Entenda por que páginas demoradas derrubam o Índice de Qualidade no Google Ads, aumentam o custo por clique e desperdiçam verba de campanha no celular.',
+          date: 'December 17, 2026',
+          category: 'Traffic & Conversion',
+          title: 'Slow Websites Make Google Ads More Expensive: How Speed Lowers Your CPC',
+          excerpt: 'Learn why slow-loading pages hurt your Google Ads Quality Score, raise your cost-per-click, and waste mobile ad spend.',
           image: '/printvolk.webp',
         },
         {
@@ -1770,10 +1770,10 @@ export const translations: Record<Language, TranslationDictionary> = {
       posts: [
         {
           slug: 'site-lento-encarece-google-ads',
-          date: '17 de Dezembro, 2026',
-          category: 'Tráfego & Conversão',
-          title: 'Site Lento Encarece o Google Ads: Como a Velocidade Reduz o Custo por Clique',
-          excerpt: 'Entenda por que páginas demoradas derrubam o Índice de Qualidade no Google Ads, aumentam o custo por clique e desperdiçam verba de campanha no celular.',
+          date: '17 de Diciembre, 2026',
+          category: 'Tráfico y Conversión',
+          title: 'Un Sitio Lento Encarece Google Ads: Cómo la Velocidad Reduce el Costo por Clic',
+          excerpt: 'Descubre por qué las páginas lentas bajan el Nivel de Calidad en Google Ads, suben el costo por clic y desperdician presupuesto móvil.',
           image: '/printvolk.webp',
         },
         {

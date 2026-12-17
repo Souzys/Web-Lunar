@@ -879,6 +879,59 @@ export const BLOG_POSTS_I18N: Record<Language, Record<string, BlogPostDetail>> =
     },
   },
   en: {
+    'site-lento-encarece-google-ads': {
+      slug: 'site-lento-encarece-google-ads',
+      title: 'Slow Websites Make Google Ads More Expensive: How Speed Lowers Your CPC',
+      seoTitle: 'Do Slow Websites Make Google Ads More Expensive? (2026)',
+      date: 'December 17, 2026',
+      readTime: '5 min read',
+      category: 'Traffic & Conversion',
+      excerpt: 'Learn why slow-loading pages hurt your Google Ads Quality Score, raise your cost-per-click, and waste mobile ad spend.',
+      image: '/printvolk.webp',
+      author: {
+        name: 'Lucas Souza',
+        role: 'Founder at Web Lunar',
+      },
+      sections: [
+        {
+          heading: 'The invisible tax of slow pages on paid campaigns',
+          paragraphs: [
+            'Many companies increase their paid traffic budget expecting more leads, while ignoring what happens in the first 3 seconds after the click. When a page takes too long to load on mobile, a large share of visitors close the tab before even reading the offer.',
+            'In Google Ads, this bounce does not just cost you leads: it signals poor landing page experience, lowers your Quality Score, and forces you to pay more for the exact same click than a competitor with a fast website.',
+          ],
+          callout: 'You pay for the click the moment a user taps your ad — if the page does not open fast, the budget is already spent with zero chance of conversion.',
+        },
+        {
+          heading: 'How speed affects Quality Score and CPC',
+          paragraphs: [
+            'The Google Ads auction weighs three main pillars: ad relevance, expected click-through rate, and landing page experience. Heavy pages overloaded with scripts and unoptimized images drag that score down.',
+          ],
+          list: [
+            'A lower Quality Score requires higher bids to hold the same ad position.',
+            'High mobile bounce rates on 4G/5G drastically reduce return on ad spend (ROAS).',
+            'Slow forms and WhatsApp buttons stall conversions at the moment of highest intent.',
+          ],
+        },
+        {
+          heading: 'How to turn clicks into qualified leads',
+          paragraphs: [
+            'Instead of sending paid traffic to a generic, heavy page, route campaigns to a conversion-focused Landing Page with sub-second loading and messaging aligned with the ad.',
+            'Want to know which structure fits your business best? Use our free calculator to simulate scope and timeline in 30 seconds.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          question: 'Does a fast website really lower Google Ads CPC?',
+          answer: 'Yes. Improving landing page experience helps raise your Quality Score, which reduces the bid needed to compete for top positions.',
+        },
+        {
+          question: 'What is the ideal load time for ad campaigns?',
+          answer: 'Ideally, the main content should appear in under 1.5 seconds on mobile so visitors do not abandon the page before seeing your offer.',
+        },
+      ],
+      conclusion: 'Before putting more budget into ads, make sure your landing page is built to convert fast on mobile. Simulate your project in the Web Lunar calculator or talk to our team.',
+    },
     'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo': {
       slug: 'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo',
       title: 'How to Get Your Business Cited in ChatGPT, Perplexity & Google AI Overviews (2026 GEO Guide)',
@@ -1554,6 +1607,59 @@ export const BLOG_POSTS_I18N: Record<Language, Record<string, BlogPostDetail>> =
     },
   },
   es: {
+    'site-lento-encarece-google-ads': {
+      slug: 'site-lento-encarece-google-ads',
+      title: 'Un Sitio Lento Encarece Google Ads: Cómo la Velocidad Reduce el Costo por Clic',
+      seoTitle: '¿Un Sitio Lento Encarece Google Ads? Cómo Bajar el CPC (2026)',
+      date: '17 de Diciembre, 2026',
+      readTime: '5 min de lectura',
+      category: 'Tráfico y Conversión',
+      excerpt: 'Descubre por qué las páginas lentas bajan el Nivel de Calidad en Google Ads, suben el costo por clic y desperdician presupuesto móvil.',
+      image: '/printvolk.webp',
+      author: {
+        name: 'Lucas Souza',
+        role: 'Fundador de Web Lunar',
+      },
+      sections: [
+        {
+          heading: 'El impuesto invisible de la lentitud en campañas de pago',
+          paragraphs: [
+            'Muchas empresas aumentan el presupuesto de tráfico pago esperando más cotizaciones, pero ignoran lo que ocurre en los primeros 3 segundos tras el clic. Cuando una página tarda en abrir en el móvil, gran parte de los visitantes cierra la pestaña antes de leer la oferta.',
+            'En Google Ads, ese abandono no solo genera pérdida de leads: señala una mala experiencia en la página de destino, reduce el Nivel de Calidad y te hace pagar más por el mismo clic que un competidor con un sitio rápido.',
+          ],
+          callout: 'Pagas por el clic en el instante en que el usuario toca el anuncio: si la página no abre rápido, el presupuesto ya se gastó sin posibilidad de conversión.',
+        },
+        {
+          heading: 'Cómo la velocidad afecta el Nivel de Calidad y el CPC',
+          paragraphs: [
+            'La subasta de Google Ads evalúa tres pilares principales: relevancia del anuncio, tasa de clics esperada y experiencia en la página de destino. Páginas pesadas, llenas de scripts e imágenes sin optimizar derrumban esa puntuación.',
+          ],
+          list: [
+            'Un Nivel de Calidad menor exige pujas más altas para mantener la misma posición.',
+            'Una alta tasa de rebote en 4G/5G reduce drásticamente el retorno de la inversión (ROAS).',
+            'Formularios y botones de WhatsApp lentos frenan el cierre en el momento de mayor intención.',
+          ],
+        },
+        {
+          heading: 'Qué hacer para convertir clics en presupuestos',
+          paragraphs: [
+            'En lugar de enviar tráfico pago a una página genérica y pesada, dirige tus campañas a una Landing Page enfocada en conversión, con carga inferior a 1 segundo y mensaje alineado al anuncio.',
+            '¿Quieres saber qué estructura se adapta mejor a tu momento? Usa nuestra calculadora gratuita para simular alcance y plazo en 30 segundos.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          question: '¿Un sitio rápido realmente reduce el costo por clic en Google Ads?',
+          answer: 'Sí. Mejorar la experiencia de la página de destino ayuda a elevar el Nivel de Calidad, reduciendo el valor necesario para competir por las primeras posiciones.',
+        },
+        {
+          question: '¿Cuál es el tiempo ideal de carga para campañas?',
+          answer: 'Lo ideal es que el contenido principal aparezca en menos de 1,5 segundos en el móvil para evitar que el visitante abandone la página antes de ver la propuesta.',
+        },
+      ],
+      conclusion: 'Antes de invertir más presupuesto en anuncios, asegúrate de que tu página de destino esté preparada para convertir rápido en el móvil. Simula tu proyecto en la calculadora de Web Lunar o habla con nuestro equipo.',
+    },
     'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo': {
       slug: 'como-aparecer-no-chatgpt-perplexity-google-ai-overviews-geo',
       title: 'Cómo Hacer Que Tu Empresa Aparezca en ChatGPT, Perplexity y Google AI Overviews (Guía GEO 2026)',
