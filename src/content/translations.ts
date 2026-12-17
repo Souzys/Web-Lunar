@@ -425,7 +425,7 @@ export const translations: Record<Language, TranslationDictionary> = {
       ],
     },
     techStack: {
-      title: 'INFRAESTRUTURA & PADRÃO DE ENGENHARIA',
+      title: 'INFRAESTRUTURA & PADRÃO DE ARQUITETURA',
     },
     impact: {
       tag: 'AQUI VOCÊ ENCONTRA',
