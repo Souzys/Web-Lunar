@@ -3,7 +3,6 @@
 import { IntroSlider } from "@/components/sections/IntroSlider";
 import { Portfolio } from "@/components/sections/Portfolio";
 import { Services } from "@/components/sections/Services";
-import { TechStack } from "@/components/sections/TechStack";
 import { Impact } from "@/components/sections/Impact";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQ } from "@/components/sections/FAQ";
@@ -19,7 +18,6 @@ export function HomeClient() {
       <div className="relative z-10">
         <Portfolio />
         <Services />
-        <TechStack />
         <Impact />
         <Testimonials />
         <FAQ />
